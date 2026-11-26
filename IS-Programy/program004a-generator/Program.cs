@@ -29,7 +29,6 @@ foreach (int n in numbers)
     else if (n < 0) negative++;
     else zero++;
 
-    // n % 2 je u záporných lichých čísel -1, proto porovnání s 0, ne s 1
     if (n % 2 == 0) even++;
     else odd++;
 }
